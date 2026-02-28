@@ -1,0 +1,8 @@
+.about-section ul {
+  max-width: 1500px;        
+  padding-left: 15px;   
+  list-style-type: disc; 
+}
+.about-section ul h2 {
+    max-width: 400px;
+}

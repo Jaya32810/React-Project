@@ -1,0 +1,31 @@
+.Contact-page {
+  padding: 30px;
+  width: 100%;
+}
+
+.Contact-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+.Contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center; 
+}
+.Contact-card {
+  width: 280px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #f4f4f4;
+  text-align: center;
+
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+.Contact-page h2 {
+  color: purple;  
+}
+
+

@@ -1,0 +1,20 @@
+.Awards-clg ul {
+  max-width: 400px;        
+  padding-left: 500px;     
+  text-align: center;       
+  list-style-type: disc; 
+}
+.footer-clg {
+  max-width: 300px;        
+  text-align: left;       
+}
+.Intro-text,
+.About-clg {
+  max-width: 900px;
+  margin: 30px auto;
+  text-align: center;
+}
+.image-content {
+  display: flex;
+  gap: 300px;
+}

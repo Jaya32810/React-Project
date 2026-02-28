@@ -1,0 +1,22 @@
+.Facilities-page {
+  text-align: center;
+  padding: 20px;
+}
+
+.Facilities-page h2 {
+  color: #4b2aad;
+  margin-bottom: 20px;
+}
+
+.Facilities-page p {
+  font-weight: bold;
+  margin: 15px 0 5px;
+}
+
+/* .Services-page img {
+  width: 300px;
+  height: 250px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+
+} */
